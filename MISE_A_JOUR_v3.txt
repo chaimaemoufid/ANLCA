@@ -1,0 +1,30 @@
+ANLCA — Mise à jour v3
+======================
+
+1) BASE DE DONNEES
+   - AUTOMATIQUE : au premier chargement d'une page, le site crée lui-même les tables manquantes (lib_schema.php). Rien à importer.
+   - (Facultatif) database/migration_v3.sql fait la même chose à la main ; gestion_courriers.sql = installation neuve (efface la base !).
+
+2) CONFIGURATION (config.php)
+   - BASE_URL    : URL publique du site (utilisée dans les QR Codes et les emails).
+   - MAIL_FROM   : adresse expéditrice des rappels.
+
+3) RAPPELS PAR EMAIL
+   - L'envoi utilise mail() : configurer sendmail / SMTP dans XAMPP (php.ini + sendmail.ini).
+   - Automatiser (Planificateur de tâches Windows) :
+       C:\xampp\php\php.exe C:\xampp\htdocs\ANLCA\cron_rappels.php
+   - Ou manuellement : menu Administration > Rappels > "Envoyer les rappels maintenant".
+
+4) TAMAZIGHT
+   - Fichier lang/tz.php (quelques mots de base déjà traduits ; le reste s'affiche en français).
+   - lang/tz_a_traduire.txt : liste des textes restants. A faire relire/compléter par un locuteur amazighe (terminologie IRCAM).
+
+5) NOUVEAUTES
+   - Archive > « Ajouter un PDF » : déposer le PDF complet d'une correspondance (ex. reçue par Gmail) ; elle est classée aux archives, avec icône 📄 pour l'ouvrir
+   - Suivi du courrier : chronologie, durées par statut, commentaires et @mentions (dossier.php)
+   - Délégation de validation pendant une absence (Mon profil)
+   - Registre officiel imprimable en PDF (menu Registre)
+   - Étiquette QR à coller sur le courrier papier (icône étiquette)
+   - Annuaire des correspondants + auto-complétion (Administration > Annuaire)
+   - Rappels automatiques par email (Administration > Rappels)
+   - Les noms de ministères/wilayas fournis sont une base de départ : à vérifier/modifier dans l'Annuaire.

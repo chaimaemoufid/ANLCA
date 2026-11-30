@@ -1,0 +1,212 @@
+# Liste des textes à traduire en tamazight (tifinagh)
+# Format : clé | texte français | traduction (à remplir)
+# Reporter ensuite dans lang/tz.php :  'cle'=>'ⵜⴰⵔⵊⵎⴰ',
+
+app | Gestion des Flux | 
+dashboard | Tableau de bord | 
+courriers | Courriers | 
+services | Services | 
+users | Utilisateurs | 
+password | Mot de passe | 
+all | Tous | 
+type | Type | 
+arrive | Arrivé | 
+depart | Départ | 
+date | Date | 
+party | Expéditeur / Destinataire | 
+subject | Objet | 
+service | Service | 
+agent | Agent | 
+actions | Actions | 
+confirm_del | Êtes-vous sûr de vouloir supprimer ce courrier ? | 
+save | Enregistrer | 
+cancel | Annuler | 
+export | Exporter | 
+print | Imprimer / PDF | 
+en_attente | En attente | 
+transmis | Transmis | 
+en_cours | En cours | 
+traite | Traité | 
+total | Total | 
+late | Taux de retard | 
+avg | Temps moyen de traitement | 
+hours | h | 
+archive | Archive | 
+due | Échéance | 
+linked | Courrier lié | 
+files | Pièces jointes | 
+role | Rôle | 
+super_admin | Super Admin | 
+chef | Chef de Service | 
+r_agent | Agent | 
+active | Actif | 
+num | N° d'ordre | 
+from | Du | 
+to | Au | 
+bad_login | Identifiants incorrects | 
+monthly | Volume mensuel | 
+by_status | Répartition par statut | 
+by_service | Par service | 
+fiche | Fiche officielle / Accusé de réception | 
+authentic | Courrier authentique | 
+notfound | Courrier introuvable | 
+name_fr | Nom (FR) | 
+name_ar | Nom (AR) | 
+newpass | Nouveau mot de passe (optionnel) | 
+none | — | 
+todo | À valider | 
+examine | Examiner | 
+feedback | Retours reçus | 
+submit_rv | Soumettre au responsable | 
+reviewer | Responsable | 
+message | Message (optionnel) | 
+valide | Valider | 
+a_corriger | À corriger | 
+comment | Commentaire du responsable | 
+history | Historique des validations | 
+pending | En attente de réponse | 
+priority | Priorité | 
+normale | Normale | 
+urgent | Urgent | 
+tres_urgent | Très urgent | 
+confidential | Mention « Confidentiel » | 
+channel | Mode de réception / d'envoi | 
+poste | Courrier postal | 
+ch_email | Email | 
+main | Remise en main propre | 
+autre | Autre | 
+ref_ext | Référence de l'expéditeur | 
+pages | Nombre de pages | 
+notes | Instructions / observations | 
+n_courriers | courrier(s) | 
+search_arch | Rechercher : date (ex. 09/11/2026), année, n° ou texte… | 
+arrives | Courriers arrivés | 
+departs | Courriers départ | 
+urg_kpi | Urgents en cours | 
+year_kpi | Cette année | 
+no_result | Aucun résultat | 
+hero | Chaque courrier suivi, de sa réception jusqu'à sa réponse. | 
+new_courrier | Enregistrer un courrier | 
+open_archive | Ouvrir l'archive | 
+todo_today | courriers en attente de traitement | 
+e403 | Accès refusé | 
+e403_d | Vous n'avez pas l'autorisation d'accéder à cette page. | 
+e404 | Page introuvable | 
+e404_d | Le contenu demandé n'existe pas ou n'est plus disponible. | 
+home | Retour à l'accueil | 
+saved | Enregistré avec succès | 
+err | Une erreur est survenue | 
+deleted | Courrier supprimé | 
+updated | Statut mis à jour | 
+prio_list | À traiter en priorité | 
+overdue | En retard | 
+due_on | Échéance | 
+nothing | Rien d'urgent pour le moment | 
+secure | Espace sécurisé réservé au personnel de l'ANLCA | 
+show | Afficher | 
+loading | Chargement… | 
+journal | Journal d'audit | 
+profile | Mon profil | 
+cur_pw | Mot de passe actuel | 
+new_pw | Nouveau mot de passe (8 caractères min.) | 
+conf_pw | Confirmer le mot de passe | 
+pw_ok | Mot de passe modifié | 
+pw_bad | Mot de passe actuel incorrect | 
+pw_short | Minimum 8 caractères | 
+pw_diff | Les mots de passe ne correspondent pas | 
+prof_ok | Profil mis à jour | 
+user | Utilisateur | 
+action | Action | 
+detail | Détail | 
+prev | Précédent | 
+next | Suivant | 
+notif | Notifications | 
+security | Sécurité | 
+info | Informations | 
+admin | Administration | 
+registre | Registre officiel | 
+correspondents | Annuaire | 
+reminders | Rappels | 
+follow | Suivi du courrier | 
+label | Étiquette QR | 
+dossier_of | Suivi du courrier | 
+timeline | Chronologie | 
+comments | Commentaires internes | 
+no_comments | Aucun commentaire pour le moment. | 
+add_comment | Écrire un commentaire… (tapez @ pour mentionner un collègue) | 
+send | Envoyer | 
+by | par | 
+stage_times | Temps passé par statut | 
+total_time | Durée totale | 
+still | en cours | 
+no_events | Aucun événement. | 
+ev_create | Courrier enregistré | 
+ev_update | Courrier modifié | 
+ev_status | Statut modifié | 
+ev_submit | Transmis pour validation | 
+ev_review_valide | Validé par le responsable | 
+ev_review_a_corriger | Renvoyé pour correction | 
+ev_comment | Commentaire ajouté | 
+ev_delegate | Validation traitée par délégation | 
+mentioned | Vous avez été mentionné(e) | 
+mention_in | vous a mentionné(e) sur le courrier | 
+mention_note | Une personne mentionnée obtient l'accès à ce courrier. | 
+deleg | Délégation (absence) | 
+deleg_hint | Pendant votre absence, les validations qui vous sont adressées sont traitées par la personne choisie. | 
+deleg_to | Déléguer mes validations à | 
+deleg_add | Activer la délégation | 
+deleg_banner | Vos validations sont déléguées à | 
+deleg_by | par délégation de | 
+deleg_ok | Délégation enregistrée | 
+deleg_bad | Dates ou personne invalides | 
+deleg_del | Supprimer | 
+deleg_none | Aucune délégation programmée. | 
+until | jusqu'au | 
+deleg_to_you | Vous remplacez | 
+reg_title | Registre des courriers | 
+reg_year | Année | 
+reg_obs | Observations / Émargement | 
+reg_close | Registre arrêté à | 
+reg_made | Fait à | 
+reg_resp | Le responsable | 
+reg_print | Imprimer / Enregistrer en PDF | 
+reg_official | Document officiel | 
+reg_hint | Choisissez le type et l'année puis imprimez : dans la fenêtre d'impression, sélectionnez « Enregistrer au format PDF ». | 
+reg_show | Afficher | 
+reg_num | N° d'ordre | 
+lbl_print | Imprimer l'étiquette | 
+lbl_copies | Exemplaires | 
+lbl_hint | Étiquette à coller sur le courrier papier : le QR Code mène à la fiche d'authenticité. | 
+dir_title | Annuaire des correspondants | 
+dir_hint | Ces noms sont proposés automatiquement lors de la saisie d'un courrier (champ Expéditeur / Destinataire). | 
+dir_kind | Catégorie | 
+city | Ville | 
+k_ministere | Ministère | 
+k_institution | Institution | 
+k_wilaya | Wilaya | 
+k_academie | Académie | 
+k_commune | Commune | 
+k_entreprise | Entreprise | 
+k_autre | Autre | 
+dir_saved | Annuaire mis à jour | 
+rem_title | Rappels automatiques par email | 
+rem_days | Prévenir ce nombre de jours avant l'échéance | 
+rem_send | Envoyer les rappels maintenant | 
+rem_none | Aucun rappel à envoyer pour le moment. | 
+rem_done | Rappels traités | 
+rem_log | Historique des envois | 
+rem_howto | Automatisation quotidienne | 
+rem_kind_j2 | Échéance proche | 
+rem_kind_over | En retard | 
+rem_ok | Envoyé | 
+rem_ko | Échec | 
+recipients | Destinataires | 
+rem_pending | Courriers concernés | 
+rem_mail_note | L'envoi utilise la fonction mail() de PHP : configurez sendmail/SMTP dans XAMPP (ou le serveur d'hébergement). | 
+u_d | j | 
+u_h | h | 
+u_m | min | 
+u_now | à l'instant | 
+delegated | délégué | 
+other | Autre | 
+rem_days_lbl | jours | 

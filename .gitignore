@@ -1,0 +1,14 @@
+# Fichiers uploadés par les utilisateurs (on garde seulement le .htaccess de protection)
+uploads/*
+!uploads/.htaccess
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs et sauvegardes
+*.log
+*.bak
+*.sql.gz
